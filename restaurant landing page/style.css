@@ -1,0 +1,90 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background-image: url(Background2.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 50px;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* HERO CONTENT */
+.hero-content {
+    text-align: center;
+    margin-top: 200px;
+}
+
+.hero-content h2 {
+    font-size: 48px;
+}
+
+.hero-content button {
+    padding: 12px 25px;
+    font-size: 16px;
+    background: orange;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+/* MENU */
+.menu {
+    padding: 50px;
+    text-align: center;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    padding: 20px;
+    width: 150px;
+    background: #f4f4f4;
+    border-radius: 10px;
+}
+
+/* ABOUT */
+.about {
+    padding: 50px;
+    background: #222;
+    color: white;
+    text-align: center;
+}
+
+/* FOOTER */
+footer {
+    padding: 20px;
+    background: black;
+    color: white;
+    text-align: center;
+}
